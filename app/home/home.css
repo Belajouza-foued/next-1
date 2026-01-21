@@ -1,0 +1,11 @@
+@media (max-width : 768px) {
+  .list {
+   display: flex; 
+ flex-direction: column;
+}  
+.form-dribble {
+width: 130px !important;
+margin: auto;
+}
+
+}
