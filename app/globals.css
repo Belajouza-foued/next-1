@@ -33,7 +33,40 @@ body {
 width: 130px !important;
 margin: auto;
 }
+.img-figma {
+  width: 80px;
+  
+
 }
+.container-form {
+ width: 320px !important;
+ padding: 16px;
+ transform: translateY(60px);
+}
+.title-form {
+  font-size: 10px !important;
+max-width: 200px !important;
+}
+.img-nature {
+min-height: 20px !important;
+
+}
+.text-location {
+  gap: 7px;
+}
+.number {
+transform: translateY(-50px);
+}
+}
+.hero-title {
+  font-family: 'Inter', sans-serif;
+  font-size: clamp(3rem, 6vw, 6rem);
+  font-weight: 900;
+  letter-spacing: -0.05em;
+  line-height: 1;
+  color: #1c1c1c;
+}
+
 
 
 

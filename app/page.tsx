@@ -27,7 +27,7 @@ export default function Page() {
             <div className="flex items-center gap-4">
               <div className="relative w-14 h-14 rounded-full overflow-hidden border-2 border-white shadow-sm">
                 <img 
-                  src="/images/bird.jpg" 
+                  src="/images/img-profile-1.jpg" 
                   alt="Author" 
                   className="object-cover w-full h-full"
                 />
@@ -62,14 +62,14 @@ export default function Page() {
 
       {/* SECTION 2: The Actual Website Design (The Frame) */}
       <div className="max-w-8xl mx-auto  -mt-6">
-        <div className="bg-white border-[70px] border-gray-900 border-b-0 rounded-t-[40px] shadow-2xl overflow-hidden min-h-[600px] bg-cover bg-center bg-no-repeat" style={{ backgroundImage: "url('/images/lake.avif')" }}>
+        <div className="bg-white md:border-[70px] border-[20px] border-gray-900 border-b-0 rounded-t-[40px] shadow-2xl overflow-hidden min-h-[600px] bg-cover bg-center bg-no-repeat" style={{ backgroundImage: "url('/images/lake.avif')" }}>
           
           {/* Navigation Bar */}
           <nav className="flex items-center justify-between px-10 py-6 border-gray-100">
             {/* Logo */}
             <div className="flex items-center gap-2 text-black-600">
-              <FaPlane className=" rotate-320 text-2xl" />
-              <span className="text-2xl font-black tracking-tight text-gray-900 uppercase">Tripveil</span>
+              <FaPlane className=" rotate-320 md:text-2xl text-lg" />
+              <span className="md:text-2xl text-sm font-black tracking-tight text-gray-900 uppercase">Tripveil</span>
             </div>
 
             {/* Menu Links */}
@@ -106,7 +106,7 @@ export default function Page() {
    
             {/* Nav Actions */}
             <div className="flex items-center gap-4">
-              <button className="px-6 py-2.5 rounded-full bg-gray-800 text-white font-semibold hover:bg-blue-700 transition-all shadow-blue-200">
+              <button className="md:px-6 px-3 md:py-2.5 py-1 rounded-full bg-gray-800 text-white font-semibold hover:bg-blue-700 transition-all shadow-blue-200 text-[10px] md:text-lg">
                 Contact us
               </button>
               <button className="p-2.5 rounded-full bg-gray-100 text-gray-800 hover:bg-blue-100 hover:text-blue-600 transition-all">
@@ -118,41 +118,41 @@ export default function Page() {
           {/* Hero Content Placeholder */}
        
           <div className="p-20 text-center">
-            <h2 className="text-8xl font-black text-gray-900">Explore the Unseen</h2>
+            <h2 className="hero-title">Explore the Unseen</h2>
                      </div>   
                         <div className="grid grid-cols-9"> 
                           <div className="col-span-3">
-           <div className="text-justify text-sm max-w-[270px] lg:ml-30 text-white font-bolder pt-2">
+           <div className="text-justify max-w-[90px] text-xs md:text-sm md:max-w-[270px] lg:ml-30 text-white font-bolder pt-2 ml-5">
           <p>Discover unique places beyond the tourist path; zith carefully planned trips the balance adventure, comfort and authenticity</p>
           </div>
           </div> 
           <div className="col-span-2">
-            <div className=" w-full pt-10 lg:-ml-15 ps-3 ">
+            <div className=" w-full pt-30 md:pt-10 lg:-ml-15 ps-3 img-figma -ml-12">
          <img className="opacity-40" src="/images/icon-group.png" width={200} height={100} alt="image-icon"></img>
         </div>
          </div>
            <div className="col-span-4 pt-20 lg:-ml-20 ">
-              <div className="bg-gray-700 opacity-60 w-full lg:-ml-20 p-6 rounded-full mt-5">
-               <div className="flex items-center justify-between  text-sm text-white max-w-[480px]">
-   <span className="">Location </span>
+              <div className="bg-gray-700 opacity-60 w-full lg:-ml-20 p-6 rounded-full mt-5 -ml-30 container-form">
+               <div className="flex  items-center justify-between title-form md:text-sm text-white max-w-[480px]">
+   <span className="ps-2">Location </span>
     <span className="">Date</span>
      <span className="">Guest</span>
         </div>   
-        <div className=" flex justify-between items-center max-w-2xll"  >
-<div className="bg-gray-400 rounded-full h-[30px] w-[150px]">
-  <FaMapMarkerAlt className="w-3 absolute mt-1 ms-2 pt-1 text-white"/>
-<span className="relative text-[12px] text-white px-6 opacity-90 py-1 tracking-wide font-medium">Bali iNdonesia</span>
+        <div className=" flex  md:flex-row  justify-between items-center max-w-2xll"  >
+<div className="bg-gray-400 rounded-full h-[30px] md:w-[150px] w-[70px] ">
+  <FaMapMarkerAlt className="md:w-3 absolute mt-1 ms-2 pt-1 text-white"/>
+<span className="relative md:text-[12px] text-[7px] text-white md:px-6 px-7 opacity-90 py-1 md:tracking-wide font-medium inline-block">Bali iNdonesia</span>
 </div>
-<div className="bg-gray-400 rounded-full h-[30px] w-[150px]">
-  <FaCalendarAlt className="w-3 absolute mt-1 ms-2 pt-1 text-white"/>
-<span className="relative text-[10px] text-white px-6 opacity-90 py-1 font-medium">Sunday, 15 aug 2024</span>
+<div className="bg-gray-400 rounded-full h-[30px]  md:w-[150px] w-[70px]">
+  <FaCalendarAlt className="md:w-3 w-2 absolute mt-2 ms-2  text-white"/>
+<span className="relative md:text-[12px] text-[7px] text-white px-6 opacity-90 py-1 font-medium block mt-1">Sunday, 15 aug</span>
 </div>
-<div className="bg-gray-400 rounded-full h-[30px] w-[150px]">
-  <FaMapMarkerAlt className="w-3 absolute mt-1 ms-2 pt-1 text-white"/>
-<span className="relative text-[12px] text-white px-6 opacity-90 py-1 tracking-wide font-medium">Bali iNdonesia</span>
+<div className="bg-gray-400 rounded-full h-[30px] md:w-[150px] w-[70px]">
+  <FaMapMarkerAlt className="md:w-3 w-2 absolute mt-1 ms-2 pt-1 text-white"/>
+<span className="relative text-[7px] md:text-[12px] text-white md:px-6 px-6 opacity-90 py-1 md:tracking-wide font-medium inline-block">Bali iNdonesia</span>
 </div>
 <div className="p-2 bg-white  rounded-full lg:-ml-10">
-  <FaSearch className="w-5 opacity-50" />
+  <FaSearch className="md:w-5 w-3 h-3 opacity-50" />
 </div>
 
 
@@ -160,28 +160,28 @@ export default function Page() {
 
         </div>
          </div>
-         <div className="col-span-4 pt-15">
-<div className="pt-2 bg-white shadow-2xl overflow-hidden min-h-[200px] bg-cover bg-center bg-no-repeat w-lg ml-25 " style={{backgroundImage:"url('/images/mountain.jpg')"}}>
+         <div className="col-span-4 md:pt-15 pt-30">
+<div className="pt-2  bg-white img-nature shadow-2xl overflow-hidden min-h-[200px] bg-cover bg-center bg-no-repeat md:w-lg w-[250px] md:ml-25" style={{backgroundImage:"url('/images/mountain.jpg')"}}>
 <div className="p-5">
-<h1 className="font-black text-2xl">Marking Travel</h1>
-<h1 className="font-black text-2xl">Simple & Joyful</h1>
+<h1 className="font-black md:text-2xl text-sm">Marking Travel</h1>
+<h1 className="font-black md:text-2xl text-sm pb-2">Simple & Joyful</h1>
 </div>
-<div className="flex items-center ml-5 pt-5">
-  <p className="font-bold underline cursor-pointer text-lg hover:text-gray-700">Learn More</p>
+<div className="flex items-center ml-5 md:pt-5">
+  <p className="font-bold underline cursor-pointer md:text-lg text-xs hover:text-gray-700">Learn More</p>
 </div>
 </div>
          </div>    
-         <div className="col-span-5 pt-20 lg:ml-20">
+         <div className="col-span-5 md:pt-20 lg:ml-20 ml-15 pt-30 number">
 
-              <div className="flex items-end justify-between max-w-[600px] p-5">
-<h1 className="text-4xl text-white font-bold pt-15">34K</h1>
-<h1 className="text-4xl text-white font-bold ps-5">12+</h1>
-<h1 className="text-4xl text-white font-bold ps-2">12K</h1>                
+              <div className="flex items-end justify-between md:max-w-[600px] md:p-3 max-w-[100px]">
+<h1 className="md:text-4xl text-lg text-white font-bold md:pt-5 pt-20 ps-2">34K</h1>
+<h1 className="md:text-4xl text-lg text-white font-bold md:ps-5 ps-2">12+</h1>
+<h1 className="md:text-4xl text-lg text-white font-bold md:ps-2 ps-2">12K</h1>                
               </div>
-                     <div className="flex items-center justify-between  text-lg text-white max-w-[600px] p-1 ">
-   <span className="ps-5">Location </span>
-    <span className="">Date</span>
-     <span className="">Guest</span>
+                     <div className="text-location flex items-center justify-between text-[10px]  md:text-lg text-white md:max-w-[570px] max-w-[80px] p-1">
+   <span className="md:ps-5 ps-2">Location </span>
+    <span className="ps-1">Date</span>
+     <span className="ps-1">Guest</span>
         </div> 
 
           </div>   
