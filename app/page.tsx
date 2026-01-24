@@ -23,35 +23,35 @@ export default function Page() {
           </div>
 
           {/* Author Info & Actions */}
-          <div className="flex flex-wrap items-center justify-between gap-6">
-            <div className="flex items-center gap-4">
-              <div className="relative w-14 h-14 rounded-full overflow-hidden border-2 border-white shadow-sm">
+          <div className="flex flex-wrap items-center justify-between md:gap-6">
+            <div className="flex items-center md:gap-4 ">
+              <div className="relative w-14 h-14 rounded-full overflow-hidden border-2 border-white shadow-sm img-profile-1">
                 <img 
                   src="/images/img-profile-1.jpg" 
                   alt="Author" 
-                  className="object-cover w-full h-full"
+                  className="object-cover w-full h-full img-profile-1"
                 />
               </div>
               <div>
-                <div className="flex items-center gap-2">
-                  <h2 className="font-bold text-gray-800 text-lg">Subacha shandra</h2>
+                <div className="flex items-center md:gap-2 gap-2 ml-5">
+                  <h2 className="font-bold text-gray-800 md:text-lg text-xs">Subacha shandra</h2>
                   <span className="text-gray-400 text-sm">for</span>
-                  <h2 className="font-bold text-gray-800 text-lg">Seative Digitale</h2>
-                      <p className="text-green-600 text-sm font-medium">Available for work</p>
+                  <h2 className="font-bold text-gray-800 md:text-lg text-xs">Seative Digitale</h2>
+                      <p className="text-green-600 md:text-sm text-xs font-medium">Available for work</p>
                        <p className="text-gray-600 text-xs font-medium">Follow</p>
                 </div>
                            </div>
             </div>
 
             {/* Interaction Buttons */}
-            <div className="flex items-center gap-3">
-                 <button className="p-3 bg-white border border-gray-200 rounded-full text-gray-600 hover:bg-gray-50 transition-all">
+            <div className="flex items-center gap-3 pt-5">
+                 <button className="md:p-3 p-1 bg-white border border-gray-200 rounded-full text-gray-600 hover:bg-gray-50 transition-all">
                 <FaRegHeart  size={18} />
               </button>
-                  <button className="p-3 bg-white border border-gray-200 rounded-full text-gray-600 hover:bg-gray-50 transition-all">
+                  <button className="md:p-3 p-1 bg-white border border-gray-200 rounded-full text-gray-600 hover:bg-gray-50 transition-all">
                 <FaRegBell size={18} />
               </button>
-              <button className="h-12 px-6 bg-gray-800 text-white rounded-full font-medium hover:bg-blue-700 transition-all flex items-center gap-2">
+              <button className="md:h-12 md:px-6 text-xs py-2 px-2 bg-gray-800 text-white rounded-full font-medium hover:bg-blue-700 transition-all flex items-center">
                 Get in touch
               </button>       
            
@@ -65,7 +65,7 @@ export default function Page() {
         <div className="bg-white md:border-[70px] border-[20px] border-gray-900 border-b-0 rounded-t-[40px] shadow-2xl overflow-hidden min-h-[600px] bg-cover bg-center bg-no-repeat" style={{ backgroundImage: "url('/images/lake.avif')" }}>
           
           {/* Navigation Bar */}
-          <nav className="flex items-center justify-between px-10 py-6 border-gray-100">
+          <nav className="flex items-center justify-between md:px-10 px-5 py-6 border-gray-100">
             {/* Logo */}
             <div className="flex items-center gap-2 text-black-600">
               <FaPlane className=" rotate-320 md:text-2xl text-lg" />
@@ -89,7 +89,7 @@ export default function Page() {
             </button>
               </div>
                  {open && (
-        <ul className="md:hidden absolute left-[170px] top-[310px]  bg-white shadow-md flex flex-col gap-4 p-5">
+        <ul className="md:hidden absolute left-[120px] top-[280px]  bg-white shadow-md flex flex-col gap-4 p-5">
           {['Home', 'Blog', 'Tour', 'About', 'Service'].map((item) => (
             <li key={item}>
               <a
@@ -117,7 +117,7 @@ export default function Page() {
 
           {/* Hero Content Placeholder */}
        
-          <div className="p-20 text-center">
+          <div className="md:p-10 p-5 text-center">
             <h2 className="hero-title">Explore the Unseen</h2>
                      </div>   
                         <div className="grid grid-cols-9"> 
@@ -127,12 +127,12 @@ export default function Page() {
           </div>
           </div> 
           <div className="col-span-2">
-            <div className=" w-full pt-30 md:pt-10 lg:-ml-15 ps-3 img-figma -ml-12">
+            <div className=" w-full pt-40 md:pt-10 lg:-ml-15  img-figma">
          <img className="opacity-40" src="/images/icon-group.png" width={200} height={100} alt="image-icon"></img>
         </div>
          </div>
-           <div className="col-span-4 pt-20 lg:-ml-20 ">
-              <div className="bg-gray-700 opacity-60 w-full lg:-ml-20 p-6 rounded-full mt-5 -ml-30 container-form">
+           <div className="col-span-4 md:pt-20 lg:-ml-20 pt-45 -ml-20">
+              <div className="bg-gray-700 opacity-60 w-full lg:-ml-20 -ml-20 p-6 rounded-full container-form mt-5">
                <div className="flex  items-center justify-between title-form md:text-sm text-white max-w-[480px]">
    <span className="ps-2">Location </span>
     <span className="">Date</span>
@@ -161,7 +161,7 @@ export default function Page() {
         </div>
          </div>
          <div className="col-span-4 md:pt-15 pt-30">
-<div className="pt-2  bg-white img-nature shadow-2xl overflow-hidden min-h-[200px] bg-cover bg-center bg-no-repeat md:w-lg w-[250px] md:ml-25" style={{backgroundImage:"url('/images/mountain.jpg')"}}>
+<div className="pt-2  bg-white img-nature shadow-2xl overflow-hidden min-h-[200px] bg-cover bg-center bg-no-repeat md:w-lg w-[170px] md:ml-25" style={{backgroundImage:"url('/images/mountain.jpg')"}}>
 <div className="p-5">
 <h1 className="font-black md:text-2xl text-sm">Marking Travel</h1>
 <h1 className="font-black md:text-2xl text-sm pb-2">Simple & Joyful</h1>
@@ -171,10 +171,10 @@ export default function Page() {
 </div>
 </div>
          </div>    
-         <div className="col-span-5 md:pt-20 lg:ml-20 ml-15 pt-30 number">
+         <div className="col-span-5 md:pt-20 lg:ml-20 ml-10 pt-30 number">
 
               <div className="flex items-end justify-between md:max-w-[600px] md:p-3 max-w-[100px]">
-<h1 className="md:text-4xl text-lg text-white font-bold md:pt-5 pt-20 ps-2">34K</h1>
+<h1 className="md:text-4xl text-lg text-white font-bold md:pt-5 pt-20 ps-3">34K</h1>
 <h1 className="md:text-4xl text-lg text-white font-bold md:ps-5 ps-2">12+</h1>
 <h1 className="md:text-4xl text-lg text-white font-bold md:ps-2 ps-2">12K</h1>                
               </div>
